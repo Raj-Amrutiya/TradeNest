@@ -1,0 +1,173 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap");
+
+/* Main Footer */
+
+.container-footer {
+  background: #fbfbfb;
+  border-top: 1px solid #eee;
+  padding: 30px 0 5px;
+  font-family: "Inter", sans-serif;
+  color: #666;
+}
+
+/* Footer Container */
+
+.footer-inner {
+  width: min(1100px, 92%);
+  margin: auto;
+}
+
+/* Five Column Layout */
+
+.footer-row {
+  display: grid;
+  grid-template-columns: 26% repeat(3, 19.25%) 1fr;
+}
+
+/* Logo Section */
+
+.footer-brand {
+  max-width: 242px;
+}
+
+.footer-logo {
+  display: block;
+  width: 150px;
+  margin: 10px 0 20px;
+}
+
+/* Copyright */
+
+.footer-brand p {
+  font-size: 0.8rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Social Media */
+
+.footer-social,
+.footer-badges,
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-social {
+  gap: 24px;
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+/* Divider */
+
+.footer-brand hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 24px 0;
+  opacity: 1;
+}
+
+/* Google Play and App Store */
+
+.footer-badges {
+  margin-top: 34px;
+  gap: 10px;
+}
+
+.footer-badges img {
+  height: 36px;
+  width: auto;
+}
+
+/* Column Headings */
+
+.footer-col h2 {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #424242;
+  margin: 0 0 10px;
+  line-height: 2;
+}
+
+/* Column Text */
+
+.footer-col span {
+  display: block;
+  width: fit-content;
+  font-size: 0.875rem;
+  line-height: 2;
+  margin-bottom: 10px;
+}
+
+/* Hover Colour */
+
+.footer-col span:hover,
+.footer-bottom span:hover,
+.footer-social i:hover,
+.footer-text span {
+  color: #387ed1;
+}
+
+/* Footer Legal Text */
+
+.footer-text {
+  margin-top: 40px;
+  color: #9b9b9b;
+  overflow-wrap: anywhere;
+}
+
+.footer-text p {
+  font-size: 0.65rem;
+  line-height: 1.8;
+  margin: 0 0 10px;
+}
+
+.footer-text span {
+  font-weight: 500;
+}
+
+/* Bottom Links */
+
+.footer-bottom {
+  justify-content: center;
+  gap: 8px 20px;
+  padding: 12px 0;
+  color: #9b9b9b;
+  font-size: 0.75rem;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 1080px) {
+  .footer-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 540px) {
+  .footer-row {
+    grid-template-columns: 1fr;
+  }
+}
