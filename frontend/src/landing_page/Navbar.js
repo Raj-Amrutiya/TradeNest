@@ -1,98 +1,80 @@
+
 import React from "react";
+import { Link } from "react-router-dom";
+
+import "../index.css";
 
 function NavBar() {
   return (
-    <nav
-      className="navbar navbar-light bg-white py-0 sticky-top"
-      aria-label="Main"
-      style={{
-        boxShadow: "0 1px 3px rgba(0, 0, 0, 0.08)",
-        fontFamily: "Inter, system-ui, sans-serif",
-      }}
-    >
-      <div
-        className="container-fluid px-0"
-        style={{ width: "min(92%, 1100px)", height: 64 }}
-      >
+    <nav className="navbar navbar-light bg-white py-0 sticky-top zerodha-navbar" aria-label="Main">
+      <div className="container-fluid px-0 zerodha-container">
+
         {/* Logo */}
-        <a className="navbar-brand py-0" href="/">
+        <Link className="navbar-brand py-0" to="/">
           <img
             src="/media/logo.svg"
             alt="Zerodha"
-            width="128"
+            width="205"
             className="d-block"
           />
-        </a>
+        </Link>
 
         {/* Navbar Links */}
-        <ul
-          className="navbar-nav d-none d-md-flex flex-row ms-auto align-items-center"
-          style={{
-            gap: 44,
-            fontSize: "14.4px",
-            "--bs-nav-link-color": "#666",
-            "--bs-nav-link-hover-color": "#387ed1",
-          }}
-        >
+        <ul className="navbar-nav d-none d-md-flex flex-row ms-auto align-items-center zerodha-nav-links">
+
           <li className="nav-item">
-            <a className="nav-link px-0" href="/">
+            <Link className="nav-link px-0" to="/signup">
               Signup
-            </a>
+            </Link>
           </li>
 
           <li className="nav-item">
-            <a className="nav-link px-0" href="/">
+            <Link className="nav-link px-0" to="/about">
               About
-            </a>
+            </Link>
           </li>
 
           <li className="nav-item">
-            <a className="nav-link px-0" href="/">
+            <Link className="nav-link px-0" to="/products">
               Products
-            </a>
+            </Link>
           </li>
 
           <li className="nav-item">
-            <a className="nav-link px-0" href="/">
+            <Link className="nav-link px-0" to="/pricing">
               Pricing
-            </a>
+            </Link>
           </li>
 
           <li className="nav-item">
-            <a className="nav-link px-0" href="/">
+            <Link className="nav-link px-0" to="/support">
               Support
-            </a>
+            </Link>
           </li>
+
         </ul>
 
         {/* Hamburger Button */}
         <button
           type="button"
-          className="btn border-0 p-0 d-flex align-items-center justify-content-end"
-          style={{ width: 44, height: 44, marginLeft: 14 }}
-          data-bs-toggle="offcanvas"
-          data-bs-target="#navbarDrawer"
-          aria-controls="navbarDrawer"
+          className="btn border-0 p-0 d-flex align-items-center justify-content-end zerodha-menu"
           aria-label="Open menu"
         >
-          <svg width="18" height="16" viewBox="0 0 18 16" aria-hidden="true">
+          <svg width="30" height="25" viewBox="0 0 30 25" aria-hidden="true">
             <path
-              d="M1 2H17M1 8H17M1 14H17"
+              d="M1 3H29M1 12.5H29M1 22H29"
               stroke="#424242"
-              strokeWidth="2"
+              strokeWidth="2.5"
               strokeLinecap="round"
             />
           </svg>
         </button>
+
       </div>
 
       {/* Offcanvas Menu */}
-      {/* <div
-        className="offcanvas offcanvas-end"
-        tabIndex={-1}
-        id="navbarDrawer"
-        aria-labelledby="navbarDrawerLabel">
-      </div> */}
+      {/* Add your Bootstrap offcanvas menu here when needed */}
+
     </nav>
   );
 }
