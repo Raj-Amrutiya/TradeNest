@@ -24,7 +24,7 @@ root.render(
       <Route path="/about" element={<AboutPage />} />
       <Route path="/support" element={<SupportPage />} />
       <Route path="/pricing" element={<PricingPage />} />
-      <Route path="/product" element={<ProductPage />} />
+      <Route path="/products" element={<ProductPage />} />
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
     <Footer/>
