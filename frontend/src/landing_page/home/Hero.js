@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 function Hero() {
   return (
@@ -7,7 +8,13 @@ function Hero() {
         <img src="/media/landing.svg" alt="landing" className="mb-5" />
         <h1 className='mt-5'>Invest In Everything</h1>
         <p>Online platform to invest in stocks, derivatives, mutual funds, and more</p>
-        <button className="p-2 btn btn-primary fs-5" style= {{width: '20%', margin: '0 auto'}}>Sign up for free</button>
+        <Link
+          to="/signup"
+          className="p-2 btn btn-primary fs-5"
+          style={{ width: "20%", margin: "0 auto", textDecoration: "none" }}
+        >
+          Sign up for free
+        </Link>
       </div>
     </div>
   );

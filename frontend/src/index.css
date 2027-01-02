@@ -17,14 +17,14 @@ code {
 .container-footer {
   background: #fbfbfb;
   border-top: 1px solid #eee;
-  padding: 30px 0 5px;
+  padding: 30px 0 15px;
   font-family: "Inter", sans-serif;
   color: #666;
 }
 
 /* Footer Container */
 .footer-inner {
-  width: min(1100px, 92%);
+  width: 80%;
   margin: auto;
 }
 
@@ -358,4 +358,321 @@ code {
     .zerodha-navbar .navbar-brand img {
         width: 145px;
     }
+}
+/* Font family for signup section */
+.signup-section {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+/* Top Center Headings */
+.signup-main-heading {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 450;
+  color: #424242;
+  margin-bottom: 23px;
+  padding-top: 40px;
+}
+
+.signup-sub-heading {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 450;
+  color: #666666;
+  margin-bottom: 8%;
+}
+
+/* Row Spacing */
+.signup-row {
+  column-gap: 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Left Image */
+.signup-image {
+  width: 100%;
+  max-width: 600px;
+  height: 100%;
+}
+
+/* Right Form Heaings */
+.signup-title {
+  font-size: 26px;
+  font-weight: 500;
+  color: #424242;
+  margin-bottom: 8px;
+  padding-top: 10px;
+}
+
+.signup-subtitle {
+  font-size: 18px;
+  font-weight: 400;
+  color: #9b9b9b;
+  margin-bottom: 30px;
+}
+
+/* Form width fixes both input and button to exact same width */
+.signup-form {
+  width: 100%;
+  max-width: 400px;
+}
+
+.signup-phone-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #dcdcdc;
+  border-radius: 2px;
+  height: 56px;
+  width: 100%;
+  margin-bottom: 24px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.signup-country-code {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px;
+  height: 100%;
+  border-right: 1px solid #dcdcdc;
+  font-size: 18px;
+  color: #424242;
+  background: #fff;
+  white-space: nowrap;
+}
+
+.signup-flag {
+  width: 24px;
+  height: 16px;
+  object-fit: cover;
+}
+
+.signup-phone-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 16px;
+  font-size: 18px;
+  color: #424242;
+  height: 100%;
+}
+
+.signup-phone-input::placeholder {
+  color: #b8b8b8;
+}
+
+/* Button exact same width (400px) as input */
+.signup-otp-btn {
+  width: 64%;
+  height: 56px;
+  background-color: #4184f3;
+  color: #ffffff;
+  border: none;
+  border-radius: 2px;
+  font-size: 20px;
+  font-weight: 400;
+  cursor: pointer;
+  margin-bottom: 24px;
+}
+
+.signup-otp-btn:hover {
+  background-color: #387ed1;
+}
+
+/* Terms text */
+.signup-terms {
+  font-size: 14px;
+  color: #666666;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 16px;
+}
+
+.signup-terms a,
+.signup-nri a {
+  color: #387ed1;
+  text-decoration: none;
+}
+
+.signup-terms a:hover,
+.signup-nri a:hover {
+  text-decoration: underline;
+}
+
+/* Divider exact same width */
+.signup-divider {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 0 16px 0;
+  border-top: 1px solid #eeeeee;
+}
+
+/* NRI text */
+.signup-nri {
+  font-size: 14px;
+  color: #424242;
+  width: 100%;
+  max-width: 400px;
+}
+/* Top heading */
+.investment-top-heading {
+  font-size: 25px;
+  font-weight: 400;
+  color: #424242;
+}
+
+/* Main investment wrapper */
+.investment-wrapper {
+  max-width: 960px;
+  margin: 80px auto 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+.investment-main-heading {
+  text-align: center;
+  font-size: 25px;
+  font-weight: 500;
+  color: #424242;
+  margin-bottom: 60px;
+}
+
+.investment-grid {
+  justify-content: space-between;
+  row-gap: 50px;
+  margin-bottom: 60px;
+}
+
+.investment-card {
+  padding: 0 15px;
+  max-width: 460px;
+}
+
+.investment-icon {
+  width: 96px;
+  height: 76px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.investment-text {
+  margin-left: 24px;
+}
+
+.investment-card-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: #424242;
+  margin-bottom: 10px;
+}
+
+.investment-card-desc {
+  font-size: 16px;
+  color: #666666;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.investment-explore-btn {
+  background-color: #4184f3;
+  color: #ffffff;
+  border: none;
+  border-radius: 2px;
+  padding: 12px 32px;
+  font-size: 18px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.investment-explore-btn:hover {
+  background-color: #387ed1;
+}
+
+/* ===== Steps Section (Exact Match) ===== */
+.steps-section {
+  background-color: #fafafa; /* <-- light white/gray background */
+  padding: 70px 0;
+  width: 100%;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+.steps-section {
+  background-color: #fafafa;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  padding: 70px 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+/* Inner content stays centered and normal width */
+.steps-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.steps-main-heading {
+  text-align: center;
+  font-size: 25px;
+  font-weight: 500;
+  color: #424242;
+  letter-spacing: -0.3px;
+  margin-bottom: 10px;
+}
+
+.steps-row {
+
+  margin-top: 60px !important;
+}
+
+.steps-image {
+  width: 80%;
+  height: auto;
+
+}
+
+.steps-list {
+  width: 50%;
+  max-width: 480px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.step-item:last-child {
+  border-bottom: none;
+}
+
+.step-number {
+  width: 38px;           /* <-- CHANGE THIS from 44px */
+  height: 38px;          /* <-- CHANGE THIS from 44px */
+  font-size: 15px;       /* <-- CHANGE THIS from 15px */
+  border: 1px solid #d0d0d0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #424242;
+  flex-shrink: 0;
+  background: #fff;
+}
+
+.step-text {
+  font-size: 20px;
+  color: #3c3b3b;
+  font-weight: 500;
+  line-height: 1.4;
 }

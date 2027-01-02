@@ -10,10 +10,11 @@ function Footer() {
           {/* Logo and Social Media */}
 
           <div className="footer-brand">
+            <Link to="/">
             <img className="footer-logo" src="/media/logo.svg" alt="Zerodha" />
-
+              </Link>
             <p>
-              © 2010 - 2026, Zerodha Broking Ltd.
+              © 2010 - 202, Zerodha Broking Ltd.
               <br />
               All rights reserved.
             </p>
